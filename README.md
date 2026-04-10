@@ -6,7 +6,7 @@ A powerful and efficient tool to extract, translate, and rebuild **Cliloc** file
 
 ## 🚀 Workflow
 
-The translation process is divided into three simple steps. Follow the order below to ensure everything works correctly:
+The translation process is divided into four simple steps. Follow the order below to ensure everything works correctly:
 
 ### 1️⃣ Extraction (Extract)
 First, extract the text from the original binary file into an editable format (Excel).
@@ -34,10 +34,10 @@ npm run create
 *   **Input:** `assets/cliloc.translated.xlsx`.
 *   **Output:** `assets/Cliloc.translated` (The new binary file ready for use).
 
-### 4 Save in Ultima Online Classic folder
+### Final Step: Save in Ultima Online Classic folder
 Find which Cliloc your client is currently using
 
-1. Create a backup for the current Cliloc (ex. Cliloc.enu)
+1. Create a backup for the current Cliloc (ex. Cliloc.enu -> Cliloc.enu.bak)
 2. Copy the translated Cliloc and rename (ex. Cliloc.translated -> Cliloc.enu)
 3. Restart the client
 ---
